@@ -3,7 +3,7 @@
 A 2D rolling marble platformer where a morning lab spill turns you into a glowing glass marble. Roll from morning to dusk across suburban alleys, rooftops, and dusk city highways to find the antidote before night falls.
 
 ## Play Live Demo
-👉 **[Click here to play Serum Drift](https://REPLACE-WITH-YOUR-LIVE-LINK)**  
+👉 **[Click here to play Serum Drift](https://ais-pre-yzp7d44ktb54mpmgdtitfp-496296309462.asia-northeast1.run.app)**  
 *(Playable on mobile portrait/landscape and desktop keyboard)*
 
 ## Key Features
