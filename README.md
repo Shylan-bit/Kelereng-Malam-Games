@@ -1,14 +1,15 @@
-# Kelereng Malam
+# Serum Drift
 
-Game platformer 2D bertema malam Nusantara dengan mekanik kelereng bercahaya, motif batik prosedural, serta musik dan efek suara gamelan pentatonik berbasis Web Audio API.
+A 2D rolling marble platformer where a morning lab spill turns you into a glowing glass marble. Roll from morning to dusk across suburban alleys, rooftops, and dusk city highways to find the antidote before night falls.
 
-## Mainkan Demo Langsung
-👉 **[Klik di sini untuk bermain Kelereng Malam](https://kelereng-malam.ai.studio)**
-*(Bisa dimainkan di HP portrait/landscape maupun keyboard PC)*
+## Play Live Demo
+👉 **[Click here to play Serum Drift](https://REPLACE-WITH-YOUR-LIVE-LINK)**  
+*(Playable on mobile portrait/landscape and desktop keyboard)*
 
-## Fitur Utama
-- **16 Level & 8 Zona Nusantara** (Dunia 1 & Dunia 2 lengkap dengan Pad Pantul dan Arus Angin)
-- **9 Skin Kelereng & 6 Lencana** termasuk motif Batik Kawung, Parang, Megamendung, hingga Candi Purnama
-- **Audio Gamelan 100% Web Audio API** dengan pengaturan volume musik dan efek suara
-- **4 Bahasa Otomatis** (Indonesia, Inggris, Portugis, Spanyol)
-- **Arsitektur Siap YouTube Playables** (ukuran ringan ~15 MB, adapter SDK terpisah, tanpa aset eksternal)
+## Key Features
+- **16 Levels Across 4 Time-of-Day Chapters:** Morning (Home Lab & Patio), Midday (Suburban Alley & Gutter), Afternoon (Rooftops & AC Vents), and Dusk (Overpass & City Edge)
+- **Light First-Person Story:** Clean floating inner monologue on every stage with a cliffhanger ending teasing *Serum Drift 2*
+- **9 Distinct Marble Skins & 6 Badges:** Rarity tiers (*Basic–Legendary*), unique rolling particle trails, and orbiting halos for *Reactor Gold* & *Antidote Core*
+- **Pure Web Audio Lo-Fi Chill Synth:** Cozy ambient soundtrack with gentle default volumes (25% music / 55% SFX) and independent volume sliders
+- **Auto-Detected 4 Languages:** English, Indonesian, Portuguese, and Spanish (defaults to English)
+- **YouTube Playables Ready:** Lightweight ~12 MB build, isolated SDK adapter, zero external assets or CDNs
